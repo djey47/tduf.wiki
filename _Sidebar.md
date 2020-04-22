@@ -5,6 +5,7 @@
 * [[Using|Using]]
     * [[Command Line Tools CLI|CLI]]
         * [[Cameras Tool|Cameras-Tool-CLI]]
+        * [[Database Tool|Database-Tool-CLI]]
         * [[File Tool|File-Tool-CLI]]
         * [[Mapping Tool|Mapping-Tool-CLI]]
     * [[Database Editor GUI|DatabaseEditor]]
