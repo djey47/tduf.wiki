@@ -31,3 +31,7 @@ They will be required to perform particular action.
 
 ### Optional 
 Not required; if omitted, a default value will be used instead.
+
+# Available tools
+
+cf. subpages in side-bar...
