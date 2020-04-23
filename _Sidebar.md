@@ -8,7 +8,7 @@
         * [[Database Tool|Database-Tool-CLI]]
         * [[File Tool|File-Tool-CLI]]
         * [[Mapping Tool|Mapping-Tool-CLI]]
-    * [[Database Editor GUI|DatabaseEditor]]
+    * [[Database Editor GUI|Database-Editor-GUI]]
         * [[Quick Tour|Quick-Tour-Editor]]
         * [[Handle File Mapping|File-Mapping-Editor]]
         * [[Adjust Cameras|Adjust-Cameras-Editor]]
