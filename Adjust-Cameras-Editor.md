@@ -11,8 +11,8 @@ Thus there's a new tab for **Cameras and IKs** settings in **Vehicle Slots** pro
 2. Don't forget to hit **save** button, as always!
 
 ### Screens
-![Editing cameras](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-cameras.png)
-![Selecting camera set](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-cameras-select.png)
+![Editing cameras](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-cameras.png)
+![Selecting camera set](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-cameras-select.png)
 
 ## Edit view properties
 _Note:  changing settings for a view will affect all vehicles using the same camera set. As a result, I recommend setting a dedicated camera set per slot. TDUCP already provides this, and in future updates you will be able to create new camera sets without TDUCP, too!_
@@ -29,7 +29,7 @@ _Note: negative values are accepted (may change in the future)_
 Hoping to add support for more settings in the future...
 
 ### Screens
-![Editing view settings](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-cameras-edit.png)
+![Editing view settings](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-cameras-edit.png)
 
 ## Adding copy of camera set
 _From TDUF 1.11.0_
@@ -56,10 +56,10 @@ You can export either current camera view, or all views, to a JSON file for shar
 4. Browse location of JSON file to generate
 5. That's all!
 
-_Note: More info about exported file format: https://github.com/djey47/tdu-cp/wiki/TDUF-Cameras-Patching-System_
+_Note: More info about exported file format: [[Patching Cameras|Patching-Cameras]]_
 
 ### Screens
-![Showing export options](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-cameras-export-opts.png)
+![Showing export options](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-cameras-export-opts.png)
 
 ## Importing view settings
 _From TDUF 1.11.0_
@@ -74,4 +74,4 @@ You can import multiple camera sets and their view(s) from a JSON file (created 
 
 _Note: if JSON file contains single camera set identifier, only current camera set will be updated by file contents; otherwise all camera sets matching identifiers will be updated_
 
-_Note: More info about imported file format: https://github.com/djey47/tdu-cp/wiki/TDUF-Cameras-Patching-System_
+_Note: More info about imported file format: [[Patching Cameras|Patching-Cameras]]_

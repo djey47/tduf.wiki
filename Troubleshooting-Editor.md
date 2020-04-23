@@ -25,4 +25,4 @@ For optimization and debugging reasons, internally TDUF works with JSON files of
 
 ### Check and fix database
 
-If previous resolution step did not solve the issue, you may use check and fix features of Database Editor. More info here [[GUI|TDUF-Database-Editor]] or here [[CLI|TDUF-Check-Fix-Database]].
+If previous resolution step did not solve the issue, you may use check and fix features of Database Editor. More info here [[GUI|TDUF-Database-Editor]] or here [[CLI|Database-Tool-CLI]].
