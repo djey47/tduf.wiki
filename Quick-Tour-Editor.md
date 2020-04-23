@@ -11,9 +11,9 @@
 
 ## Screenshots
 _Empty editor:_
-_![Empty editor](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-empty.png)_
+_![Empty editor](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-empty.png)_
 _Loaded database:_
-![Loaded database](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-loaded.png)
+![Loaded database](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-loaded.png)
 
 # Check and Fix database
 * In Database Editor, browse location of TDU database BNK or JSON files
@@ -22,10 +22,10 @@ _Loaded database:_
 * **Try-Fix** (may take a while). Database is repacked automatically.
 
 ## Screenshots
-![Empty editor](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-check-result.png)
+![Empty editor](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-check-result.png)
 
 # Import / Export data
-Your database need no to be loaded before using any of these features.
+Your database need not to be loaded before using any of these features.
 
 ## Updating database
 Head to **Import** button.

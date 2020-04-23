@@ -36,7 +36,7 @@ Make sure the new file has been created (**Sector-0-2-0-6-A.json** in current ex
 - To open this newly created file, use any JSON editor (currently recommending http://jsoneditoronline.org/ )
 - Here are displayed contents: 
 
-![](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/editor_pmi.PNG)
+![](https://github.com/djey47/tduf/raw/master/src/wiki/editor_pmi.PNG)
 
 - That's all for this first tutorial!
 
@@ -45,7 +45,7 @@ _As you're about to start reading this tutorial, I assume you already get genera
 
 1. Start your favorite JSON Editor, if you don't have one just head to http://jsoneditoronline.org/
 1. From editor, open generated file (or paste contents into area at left-hand side:
-![](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/editor_pmi.PNG)
+![](https://github.com/djey47/tdu-cp/raw/master/src/wiki/editor_pmi.PNG)
 
 1. Synchronize contents with editor: click on => (left-to-right arrow) to get a more comfortable view on JSON contents
 1. From the area at right-hand side, following changes are available:

@@ -5,3 +5,5 @@ This is your ultimate database editing tool! Unlike TDUMT or TDUPE, it covers al
 * [[Adjust cameras|Adjust-Cameras-Editor]]
 * [[Advanced Features|Advanced-Editor]]
 * [[Troubleshooting|Troubleshooting-Editor]]
+
+![TDUF](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-loaded.png)

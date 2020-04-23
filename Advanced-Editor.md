@@ -23,4 +23,4 @@ The tool hasn't the ability of sorting all car physics slots properly, making se
 Thanks to MagicV8, you'll find a smart table in [his website](http://drivers-paradise/index.php/tdu-1/help-tools/tduf-database-editor.html).
 Data is powered by [Google Sheets](https://docs.google.com/spreadsheets/d/1LkXyFKCRdEtM-HAf1XzrHpJvGtQ6FHqO0C3FOVCXzDU/edit?usp=sharing)
 
-If website above goes offline, here is a [PDF for backup](https://github.com/djey47/tdu-cp/blob/master/resources/wiki/TDUF%20Database%20Editor%20And%20Millis%20Platinum%20-%20Drivers%20Paradise.pdf).
+If website above goes offline, here is a [PDF as backup](https://github.com/djey47/tduf/blob/master/src/wiki/TDUF%20Database%20Editor%20And%20Millis%20Platinum%20-%20Drivers%20Paradise.pdf).
