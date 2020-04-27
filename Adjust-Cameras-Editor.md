@@ -8,7 +8,7 @@ Thus there's a new tab for **Cameras and IKs** settings in **Vehicle Slots** pro
 ## Change camera set for a vehicle slot
 ### Steps
 1. From current slot, just select another camera set in **Available cameras** list. Like before, entering the camera identifier directly still works
-2. Don't forget to hit **save** button, as always!
+2. Don't forget to hit **Save** button, as always!
 
 ### Screens
 ![Editing cameras](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-cameras.png)
@@ -22,7 +22,7 @@ _Note:  changing settings for a view will affect all vehicles using the same cam
 2. Selected view settings should appear in table 
 3. To change a particular value, double-click corresponding **Value** cell, enter new value then press ENTER.
 4. Repeat previous step as needed
-5. When all changes made, don't forget to hit **save** button!
+5. When all changes made, don't forget to hit **Save** button!
 
 _Note: negative values are accepted (may change in the future)_
 
@@ -42,7 +42,7 @@ Long expected feature, allowing to get dedicated camera sets, on-demand!
 3. A popup will appear, asking you to enter an identifier for new set. Click **OK** to confirm
 4. New camera set will be automatically assigned to current slot
 5. Customize view settings to your likings
-6. When all changes made, don't forget to hit **save** button!
+6. When all changes made, don't forget to hit **Save** button!
 
 ## Exporting view settings
 _From TDUF 1.11.0_
@@ -70,7 +70,7 @@ You can import multiple camera sets and their view(s) from a JSON file (created 
 1. From current slot, just select camera set to be updated in **Available cameras** list
 2. Click **Import...** button at the right hand
 3. Browse location of JSON file to import from
-4. Don't forget to hit **save** button!
+4. Don't forget to hit **Save** button!
 
 _Note: if JSON file contains single camera set identifier, only current camera set will be updated by file contents; otherwise all camera sets matching identifiers will be updated_
 
