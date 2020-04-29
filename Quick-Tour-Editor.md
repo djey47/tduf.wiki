@@ -18,6 +18,8 @@ _Empty editor:_
 _![Empty editor](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-empty.png)_
 _Loaded database:_
 ![Loaded database](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-loaded.png)
+_Filtering:_
+![Filtering entries](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-filtering.png)
 
 # Check and Fix database
 * In Database Editor, browse location of TDU database BNK or JSON files
