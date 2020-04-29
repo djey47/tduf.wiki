@@ -6,7 +6,7 @@
 * At first use, you may have to specify game location as well
 * **Load** (may take a while)
 * To switch to another database topic, click **Settings** bar to unfold it, then select another profile
-* From 1.13 version, search feature is available:
+* _From 1.13 version_, search feature is available:
   - either via part of entry label
   - or via entry REF
   - or via entry rank
@@ -18,6 +18,8 @@ _Empty editor:_
 _![Empty editor](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-empty.png)_
 _Loaded database:_
 ![Loaded database](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-loaded.png)
+_Switching Topics:_
+![Switching topics](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-switching-topics.png)
 _Filtering:_
 ![Filtering entries](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-filtering.png)
 
