@@ -6,6 +6,10 @@
 * At first use, you may have to specify game location as well
 * **Load** (may take a while)
 * To switch to another database topic, click **Settings** bar to unfold it, then select another profile
+* From 1.13 version, search feature is available:
+  - either via part of entry label
+  - or via entry REF
+  - or via entry rank
 * Make your changes
 * **Save** (may take a while). Database is repacked automatically.
 
