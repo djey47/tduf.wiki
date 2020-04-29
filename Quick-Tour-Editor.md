@@ -44,4 +44,4 @@ You may export current entry in any of these formats:
 * TDUPE Performance Packs.
 
 _Note: TDUF Mini export gathers any information necessary for the current entry; it will include required resources and linked entries eventually._
-_Thus, I'd recommended to manually check and edit generated .mini.json file afterwards. This page may help with mini patches understanding: [[TDUF Patching System|Database-Patching]]
+_Thus, I'd recommended to manually check and edit generated .mini.json file afterwards. This page may help with mini patches understanding: [[TDUF Patching System|Patching-Database]]
