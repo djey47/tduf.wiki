@@ -1,4 +1,4 @@
-# Description of TDUF properties file.
+# Description of TDUF properties file
 
 Have a look at **<User>\.tduf\tduf.properties** file - you might need to run TDUF editor at least once to create it:
 
