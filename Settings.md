@@ -12,9 +12,17 @@ tdu.root.directory=/home/djey/apps/tdu
 tduf.editor.debugging.enabled=false
 ```
 
-Before making any change, make sure TDUF editor has been closed.
+Before making any changes, make sure TDUF editor has been closed.
+
+## Editor settings
+`tduf.editor.profile`
+`tduf.editor.locale`
+
+## Locations
+`tdu.database.directory`
+`tdu.root.directory`
 
 ## Debugging
-`tduf.editor.debugging.enabled=false`
+`tduf.editor.debugging.enabled`
 
 Set value to `true` to enable debugging. Default value is `false`.
