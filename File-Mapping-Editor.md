@@ -29,7 +29,7 @@ This does apply to a number of database topics, though example below will focus 
 - **Registered** (Y/N) tells whether file has been added to Bnk1.map.
 
 ### Screens
-![Exploring file mapping](https://github.com/djey47/tdu-cp/raw/master/resources/wiki/tduf-database-editor-mapping-physics.png)
+![Exploring file mapping](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-mapping-physics.png)
 
 ## Fix entries
 For now, editor can fix one file entry at the time. To perform a global fix of your registry, you should use Advanced CLI tools (MappingTool). Please refer to top of this article for more information.
