@@ -4,7 +4,7 @@
 
 When reporting an issue, always check then attach contents of file: *logs/DatabaseEditor.log*
 
-*(From TDUF 1.13.0)* To ensure information is the most complete possible, you can [[enable debugging mode|Settings]] in the settings file.
+*(From TDUF 1.13.0)* To ensure information is the most complete possible, you should [[enable debugging mode|Settings#debugging]] in the settings file.
 
 ## Database paths are invalid or controls are missing (UI does not look like provided screens)
 
