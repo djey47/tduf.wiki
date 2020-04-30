@@ -6,6 +6,8 @@ Debugging mode for Database Editor allows more technical information to be writt
 To do so, edit global settings file: **documents and settings\username\ .tduf\tduf.properties** and add line:
 `tduf.editor.debugging.enabled=true`, save, then restart application.
 
+[[Settings reference|Settings#debugging]]
+
 # Disable all plugins at once
 _From TDUF 1.12.0_
 
@@ -15,6 +17,8 @@ To do so, edit global settings file: **documents and settings\username\ .tduf\td
 `tduf.editor.plugins.enabled=false`, save, then restart application.
 
 To make plugins enabled, simply change previous line: `tduf.editor.plugins.enabled=true`, then restart application.
+
+[[Settings reference|Settings#disabling-plugins]]
 
 # Milli's Platinum Patch Car list for Database Editor
 
