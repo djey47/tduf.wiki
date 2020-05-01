@@ -1,6 +1,6 @@
 # Description of TDUF properties file
 
-Have a look at **<User>\.tduf\tduf.properties** file - you might need to run TDUF editor at least once to create it:
+Have a look at **[User Home]\.tduf\tduf.properties** file - you might need to run TDUF editor at least once to create it:
 
 ```
 #TDUF configuration
