@@ -18,5 +18,6 @@
         * [[Patching Cameras|Patching-Cameras]]
         * [[Patching Database|Patching-Database]]
         * [[Reverse-Engineering Game Files|Reverse-Engineering]]
+    * [[Global Settings|Settings]]
     * [[General Troubleshooting|Troubleshooting]]
 * [[Developing|Developing]]
