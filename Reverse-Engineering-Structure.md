@@ -93,9 +93,9 @@ Here is example of CONSTANT field def:
 
 - Value of this attribute may also be a formula:
 
-    size: "=(2+3)*6" 
+        "size": "=(2+3)*6" 
 
-will be interpreted as 30.
+and will be interpreted as 30.
 
 Moreover, a formula may contain a reference to a previously read field:
 
