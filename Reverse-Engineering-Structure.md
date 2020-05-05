@@ -99,7 +99,7 @@ and will be interpreted as 30.
 
 Moreover, a formula may contain a reference to a previously read field:
 
-    size: "=5*?fieldName?" 
+        "size": "=5*?fieldName?" 
 
 will be interpreted as 30, as long a field named **fieldName** has been read before, having a value equal to 6.
 
@@ -107,16 +107,16 @@ Please note:
 - Field reference writes itself as field name declared earlier in structure, surrounded by question marks characters (?)
 - Concerning repeated fields, they get unique name each, following:
 
-    repeaterFieldName[itemRank].repeatedFieldName
+         repeaterFieldName[itemRank].repeatedFieldName
 
 e.g 
 
-    ?itemList[5].speed?
+        ?itemList[5].speed?
 
 will reference **speed** field, repeated under **itemList** field, at rank 6 (as first item is always at rank 0).
 
 - Also, it is possible to reference a repeated field with the same rank without giving the full name:
 
-    ?speed?
+        ?speed?
 
 will reference **speed** field, repeated under the same field as current one and as same rank.
