@@ -55,6 +55,8 @@ This JSON files describes known structure of .btrq files contained in vehicle BN
     - 0=Savegames,
     - 1=Others (db, btrq...)
 - **fields** : list of fields contained in this TDU file (see Field reference below)
+- (optional) **comment**: free text (surrounded by double quotes ofc), to help with understanding, debugging, etc. Does not perform any particular operation.
+
 
 Note that **cryptoMode** set to 0 or 1 will make file to be automatically encrypted/decrypted by FileTool, so you won't have to worry about it.
 
@@ -65,6 +67,7 @@ Note that **cryptoMode** set to 0 or 1 will make file to be automatically encryp
 - **size** : number of bytes used by this field (see _Size tricks_ below)
 - **subFields** : list of repeated fields (used when field type is a **REPEATER**)
 - **constantValue** : value of this field (will always be the same) - with hex format 0x[AA AA ...]
+- (optional) **comment**: free text like top-level section above.
 
 ## Field types:
 - **TEXT** : clear text data (e.g.: MAP4)
