@@ -3,6 +3,7 @@ File structures are very important; they give ability to parse TDU files and rea
 ## Example:
 This JSON files describes known structure of .btrq files contained in vehicle BNKs.
 
+```json
     {
       "name": "TDU BTRQ (BinaryTorque?)",
       "littleEndian": true,
@@ -42,11 +43,18 @@ This JSON files describes known structure of .btrq files contained in vehicle BN
           "size": 4
         },
         {
-          "name": "unknown",
+          "name": "optional",
+          "type": "UNKNOWN",
+          "size": 8,
+          "condition": "?entryCount?=10" 
+        },
+        {
+          "name": "rest",
           "type": "UNKNOWN"
         }
       ]
     }
+```
 
 ## First level information reference:
 - **name** : to identify file you want to decode
@@ -64,10 +72,11 @@ Note that **cryptoMode** set to 0 or 1 will make file to be automatically encryp
 - **name** : give clearest meaning as possible - must be unique !
 - **type** : one of predefined values indicating data kind (see _Field types_ below)
 - **signed** : true if value should be signed, false otherwise. When absent, value is considered as unsigned.
-- **size** : number of bytes used by this field (see _Size tricks_ below)
+- **size** : number of bytes used by this field (can be formula - see _Size tricks_ below)
 - **subFields** : list of repeated fields (used when field type is a **REPEATER**)
 - **constantValue** : value of this field (will always be the same) - with hex format 0x[AA AA ...]
-- (optional, TDUF 2.0+)**comment**: free text like top-level section above.
+- (optional, TDUF 2.0+)**comment**: free text like top-level section above
+- (optional, TDUF 2.0+)**condition**: determines if current field should appear or not (see _Conditions_ below)
 
 ## Field types:
 - **TEXT** : clear text data (e.g.: MAP4)
