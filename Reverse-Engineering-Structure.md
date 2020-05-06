@@ -1,7 +1,7 @@
 File structures are very important; they give ability to parse TDU files and read/write contents. We'll see below how structures do look like.
 
 ## Example:
-This JSON files describes known structure of .btrq files contained in vehicle BNKs.
+This JSON file describes known structure of files used by TDU, here is an adapted sample:
 
 ```json
     {
@@ -66,7 +66,6 @@ This JSON files describes known structure of .btrq files contained in vehicle BN
     - 1=Others (db, btrq...)
 - **fields** : list of fields contained in this TDU file (see Field reference below)
 - (optional, TDUF 2.0+)**comment**: free text (surrounded by double quotes ofc), to help with understanding, debugging, etc. Does not perform any particular operation.
-
 
 Note that **cryptoMode** set to 0 or 1 will make file to be automatically encrypted/decrypted by FileTool, so you won't have to worry about it.
 
