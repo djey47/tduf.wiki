@@ -123,3 +123,7 @@ will reference **speed** field, repeated under **itemList** field, at rank 6 (as
         ?speed?
 
 will reference **speed** field, repeated under the same field as current one and as same rank.
+
+## Conditions
+*Available from TDUF 2.0*
+
