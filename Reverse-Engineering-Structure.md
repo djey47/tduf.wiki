@@ -6,6 +6,7 @@ This JSON files describes known structure of .btrq files contained in vehicle BN
 ```json
     {
       "name": "TDU BTRQ (BinaryTorque?)",
+      "comment": "A global comment about file structure...",
       "littleEndian": true,
       "cryptoMode": 1,
       "fields": [
@@ -44,6 +45,7 @@ This JSON files describes known structure of .btrq files contained in vehicle BN
         },
         {
           "name": "optional",
+          "comment": "only present when 10 entries...",
           "type": "UNKNOWN",
           "size": 8,
           "condition": "?entryCount?=10" 
