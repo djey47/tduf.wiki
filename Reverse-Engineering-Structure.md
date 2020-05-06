@@ -100,7 +100,7 @@ Here is example of CONSTANT field def:
 
 and will be interpreted as 30.
 
-Moreover, a formula may contain a reference to a previously read field:
+Moreover, a formula may contain a reference to one (or more) previously read fields:
 
         "size": "=5*?fieldName?" 
 
