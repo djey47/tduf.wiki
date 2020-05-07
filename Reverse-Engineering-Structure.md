@@ -5,6 +5,9 @@ File structures are very important; they give ability to parse TDU files and rea
 - [[First level information reference|Reverse-Engineering-Structure#first-level-information-reference]]
 - [[Field/subfield reference|Reverse-Engineering-Structure#field-subfield-reference]]
   - [[Field types|Reverse-Engineering-Structure#field-types]]
+  - [[Size tricks|Reverse-Engineering-Structure#size-tricks]]
+  - [[Conditions|Reverse-Engineering-Structure#conditions]]
+  - [[References|Reverse-Engineering-Structure#references]]
 
 ## Let's start with example
 This JSON file describes known structure of files used by TDU, here is an adapted sample:
