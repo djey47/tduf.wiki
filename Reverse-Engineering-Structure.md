@@ -3,6 +3,8 @@ File structures are very important; they give ability to parse TDU files and rea
 ## Contents
 - [[Let's start with example|Reverse-Engineering-Structure#lets-start-with-example]]
 - [[First level information reference|Reverse-Engineering-Structure#first-level-information-reference]]
+- [[Field/subfield reference|Reverse-Engineering-Structure#field-subfield-reference]]
+  - [[Field types|Reverse-Engineering-Structure#field-types]]
 
 ## Let's start with example
 This JSON file describes known structure of files used by TDU, here is an adapted sample:
@@ -83,7 +85,7 @@ Note that **cryptoMode** set to 0 or 1 will make file to be automatically encryp
 - (optional, TDUF 2.0+)**comment**: free text like top-level section above
 - (optional, TDUF 2.0+)**condition**: determines if current field should appear or not (see _Conditions_ below)
 
-## Field types:
+### Field types:
 - **TEXT** : clear text data (e.g.: MAP4)
 - **INTEGER** : an integer, numeric value (e.g.: 53)
 - **FPOINT** : a floating-point, numeric value (e.g.: 235,6547)
@@ -100,7 +102,7 @@ Here is example of CONSTANT field def:
           "constantValue": "0x[10 BE AD 86]",
         },
 
-## Size tricks:
+### Size tricks:
 **Size** attribute is basically the number of bytes used by corresponding field, but with some exceptions:
 - When **UNKNOWN** field type, it is not mandatory - if omitted, the field is expected to occupy all remaining bytes in file.
 - When **REPEATER**, its meaning is the count of repeated items. It's not mandatory either - if omitted, the sub-items are expected to be repeated till the end of the file.
@@ -138,10 +140,10 @@ will reference **speed** field, repeated under **itemList** field, at rank 6 (as
 
 will reference **speed** field, repeated under the same field as current one and as same rank.
 
-## Conditions
+### Conditions
 *Available from TDUF 2.0*
 Allows to consider some fields only when given condition is satisfied. It's particularly useful when file structure is dynamic, depending on value of one or many fields.
 
-## References
+### References
 *Available from TDUF 2.0*
 Handles address pointers in files: some fields may refer to particular location in same file, expressed with Integer value. That's the address of another item, in bytes from beginning.
