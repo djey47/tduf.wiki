@@ -1,7 +1,7 @@
 File structures are very important; they give ability to parse TDU files and read/write contents. We'll see below how structures do look like.
 
 ## Contents
-- [[Let's start with example|#]]
+- [[Let's start with example|#lets-start-with-example]]
 
 ## Let's start with example
 This JSON file describes known structure of files used by TDU, here is an adapted sample:
