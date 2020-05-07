@@ -136,4 +136,8 @@ will reference **speed** field, repeated under the same field as current one and
 
 ## Conditions
 *Available from TDUF 2.0*
+Allows to consider some fields only when given condition is satisfied. It's particularly useful when file structure is dynamic, depending on value of one or many fields.
 
+## References
+*Available from TDUF 2.0*
+Handles address pointers in files: some fields may refer to particular location in same file, expressed with Integer value. That's the address of another item, in bytes from beginning.
