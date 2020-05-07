@@ -1,7 +1,8 @@
 File structures are very important; they give ability to parse TDU files and read/write contents. We'll see below how structures do look like.
 
 ## Contents
-- [[#lets-start-with-example]]
+- [[Let's start with example|Reverse-Engineering-Structure#lets-start-with-example]]
+- [[First level information reference|Reverse-Engineering-Structure#first-level-information-reference]]
 
 ## Let's start with example
 This JSON file describes known structure of files used by TDU, here is an adapted sample:
