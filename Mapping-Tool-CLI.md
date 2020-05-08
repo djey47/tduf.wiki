@@ -1,5 +1,5 @@
 # Updating Bnk1.map with added files
-Your TDU directory should contain all files you want to be added with the patch. Then, use MappingTool from TDUF Command Line.
+Your TDU directory should contain all files you want to be used by your mod. Then, use MappingTool from TDUF Command Line.
 
 ## Display list of added files:
     MappingTool list-missing -b "<TDU banks dir>"
