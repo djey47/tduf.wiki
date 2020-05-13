@@ -148,6 +148,29 @@ will reference **speed** field, repeated under the same field as current one and
 
 Allows to consider some fields only when given condition is satisfied. It's particularly useful when file structure is dynamic, depending on value of one or many fields.
 
+Alot like formulas seen above, condition value contains a logical operator between 2 numerical values, which can be field references as well. For example, if we know that some field is present only when a previously read field is set to 1:
+
+```json
+...
+        {
+          "name": "aFlag",
+          "type": "INTEGER",
+          "size": 1,
+        },
+        {
+          "name": "aConditionedField",
+          "type": "INTEGER",
+          "size": 4,
+          "condition": "?aFlag?=1",
+        },
+...
+```
+
+Following operators are supported:
+- a<b: strictly lower than
+- a>b: strictly higher than
+- a=b: equal.
+
 ### References
 *Available from TDUF 2.0*
 
