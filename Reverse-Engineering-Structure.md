@@ -167,9 +167,9 @@ Alot like formulas seen above, condition value contains a logical operator betwe
 ```
 
 Following operators are supported:
-- a<b: strictly lower than
-- a>b: strictly higher than
-- a=b: equal.
+- a**<**b: strictly lower than
+- a**>**b: strictly higher than
+- a**=**b: equal.
 
 ### References
 *Available from TDUF 2.0*
