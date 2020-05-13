@@ -82,7 +82,8 @@ Note that **cryptoMode** set to 0 or 1 will make file to be automatically encryp
 - **name** : give clearest meaning as possible - must be unique !
 - **type** : one of predefined values indicating data kind (see _Field types_ below)
 - **signed** : true if value should be signed, false otherwise. When absent, value is considered as unsigned.
-- **size** : number of bytes used by this field (can be formula - see _Size tricks_ below)
+- **size** : number of bytes used by this field / items count in a **REPEATER** (can be formula - see _Size tricks_ below)
+- **contentsSize** : number of bytes used by all fields in a **REPEATER** (can be formula - see _Size tricks_ below)
 - **subFields** : list of repeated fields (used when field type is a **REPEATER**)
 - **constantValue** : value of this field (will always be the same) - with hex format 0x[AA AA ...]
 - (optional, TDUF 2.0+)**comment**: free text like top-level section above
@@ -106,7 +107,9 @@ Here is example of CONSTANT field def:
         },
 
 ### Size tricks:
-**Size** attribute is basically the number of bytes used by corresponding field, but with some exceptions:
+
+#### Size attribute
+...is basically the number of bytes used by corresponding field, but with some exceptions:
 - When **UNKNOWN** field type, it is not mandatory - if omitted, the field is expected to occupy all remaining bytes in file.
 - When **REPEATER**, its meaning is the count of repeated items. It's not mandatory either - if omitted, the sub-items are expected to be repeated till the end of the file.
 - When **INTEGER** field type, only supported values are 1 or 2 or 4. 
@@ -142,6 +145,13 @@ will reference **speed** field, repeated under **itemList** field, at rank 6 (as
         ?speed?
 
 will reference **speed** field, repeated under the same field as current one and as same rank.
+
+#### contentsSize attribute
+... is reserved to **REPEATER** fields only, its meaning is the size of repeated items, in bytes. It may be a formula, as **size** attribute above.
+
+While parsing sub-items of a given repeater, TDUF will stop when reaching given amount of bytes.
+
+Note that **size** and **contentsSize** attributes cannot be used altogether, **size** taking precedence.
 
 ### Conditions
 *Available from TDUF 2.0*
