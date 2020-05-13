@@ -149,7 +149,7 @@ will reference **speed** field, repeated under the same field as current one and
 #### contentsSize attribute
 ... is reserved to **REPEATER** fields only, its meaning is the size of repeated items, in bytes. It may be a formula, as **size** attribute above.
 
-While parsing sub-items of a given repeater, TDUF will stop when reaching given amount of bytes.
+TDUF will stop parsing sub-items of a given repeater when given amount of bytes is reached.
 
 Note that **size** and **contentsSize** attributes cannot be used altogether, **size** taking precedence.
 
