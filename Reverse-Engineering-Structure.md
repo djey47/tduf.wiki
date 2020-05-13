@@ -151,7 +151,7 @@ will reference **speed** field, repeated under the same field as current one and
 
 TDUF will stop parsing sub-items of a given repeater when given amount of bytes is reached.
 
-Note that **size** and **contentsSize** attributes cannot be used altogether, **size** taking precedence.
+Note that **size** and **contentsSize** attributes may be used altogether, processing will check conditions in following order, **size** reached, otherwise **contentsSize** reached.
 
 ### Conditions
 *Available from TDUF 2.0*
