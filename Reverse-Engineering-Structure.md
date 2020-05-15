@@ -251,6 +251,6 @@ Once parsing done and JSON file generated, following contents will be observed:
 }
 ```
 
-A special section, **#links#**, will appear in generated file. It lists all matched links while parsing. In example above, **targetKey** gives access to any repeater item which has been targeted.
+A special section, `#links#`, will appear in generated file. It lists all matched links while parsing. In example above, **targetKey** gives access to any repeater item which has been targeted.
 
-To manually go to a targeted item, you have to find in same JSON file the repeated array at `targetKey` location. Here, the target for linkSource1 is in `linkedEntry` array at first position (0), target for linkSource2 is in the same array at second position (1).
+To manually go to a targeted item, you have to find in same JSON file the repeated array at `targetKey` location. Here, the target for linkSource1 is in `linkedEntry` array at first position (0), target for linkSource2 is in this array at second position (1).
