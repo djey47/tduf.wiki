@@ -187,11 +187,11 @@ Following operators are supported:
 ### References
 *Available from TDUF 2.0*
 
-Handles address pointers in files: some fields may refer to particular location in same file, expressed with Integer value. That's the address of another item, in bytes from beginning.
+Handles address pointers in files: some fields may refer to particular location in same file, expressed with numeric value. That's the address of another item, in bytes.
 
 In this article, we will identify those particular fields this way:
-- link source is a field pointing to another field, with an address in bytes (from beginning of parsed file)
-- link target is field pointed by link source. It's assumed to be every item within a repeater.
+- link source is a field pointing to another field, at a particular address in bytes (from beginning of parsed file)
+- link target is field pointed by link source. It's assumed to be an item within a repeater.
 
 For now, TDUF supports only link sources as **INTEGER** fields (providing address to targets) and link targets as **REPEATER** fields.
 
@@ -224,7 +224,7 @@ Given the following structure extract:
 }
 ```
 
-When parsing file matching structure above, TDUF will create associations between *isLinkSource* tagged field and *isLinkTarget* tagged repeater field, when adresses actually match.
+When parsing file matching above structure, TDUF will create associations between *isLinkSource* tagged field and *isLinkTarget* tagged repeater field, when adresses actually match.
 
 Once parsing done and JSON file generated, following contents will be observed:
 ```json
@@ -243,14 +243,11 @@ Once parsing done and JSON file generated, following contents will be observed:
       "sourceKey": "linkSource1",
       "targetKey": "linkedEntries[0]."
     },
-    {
-      "sourceKey": "linkSource2",
-      "targetKey": "linkedEntries[1]."
-    }
+    ...
   ]
 }
 ```
 
-A special section, `#links#`, will appear in generated file. It lists all matched links while parsing. In example above, **targetKey** gives access to any repeater item which has been targeted.
+A special section, `#links#`, will appear in generated file. It lists all matched links while parsing. In above example, **targetKey** gives access to any repeater item which has been targeted.
 
-To manually go to a targeted item, you have to find in same JSON file the repeated array at `targetKey` location. Here, the target for linkSource1 is in `linkedEntry` array at first position (0), target for linkSource2 is in this array at second position (1).
+To manually go to a targeted item, you have to find in same JSON file the repeater array at `targetKey` location. Here, the target for linkSource1 is in `linkedEntry` array at first position (0).
