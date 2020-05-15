@@ -224,7 +224,7 @@ Given the following structure extract:
 }
 ```
 
-When parsing file matching structure above, TDUF will create an association between *isLinkSource* tagged field and *isLinkTarget* tagged repeater field.
+When parsing file matching structure above, TDUF will create associations between *isLinkSource* tagged field and *isLinkTarget* tagged repeater field, when adresses actually match.
 
 Once parsing done and JSON file generated, following contents will be observed:
 ```json
