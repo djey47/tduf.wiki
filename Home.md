@@ -1,6 +1,6 @@
 ## Introduction
 
-[What TDUF is: official thread](http://forum.turboduck.net/threads/32570-djey-tduf-toolset-18)
+[What TDUF is: official thread](https://turboduck.net/forums/topic/33423-djey-tduf-toolset/)
 
 * [[Installing|Installing]]
 * [[Using|Using]]
