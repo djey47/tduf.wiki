@@ -88,6 +88,9 @@ Note that **cryptoMode** set to 0 or 1 will make file to be automatically encryp
 - **constantValue** : value of this field (will always be the same) - with hex format 0x[AA AA ...]
 - (optional, TDUF 2.0+)**comment**: free text like top-level section above
 - (optional, TDUF 2.0+)**condition**: determines if current field should appear or not (see _Conditions_ below)
+- (optional, TDUF 2.0+)**linkSource**: true meaning that current field value is address to another field (see _References_ below), only applicable to an **INTEGER**
+- (optional, TDUF 2.0+)**linkTarget**: true meaning that each repeated value is pointed by a link source (see _References_ below), only applicable to a **REPEATER**.
+
 
 ### Field types:
 - **TEXT** : clear text data (e.g.: MAP4)
@@ -185,3 +188,65 @@ Following operators are supported:
 *Available from TDUF 2.0*
 
 Handles address pointers in files: some fields may refer to particular location in same file, expressed with Integer value. That's the address of another item, in bytes from beginning.
+
+In this article, we will identify those particular fields this way:
+- link source is a field pointing to another field, with an address in bytes (from beginning of parsed file)
+- link target is field pointed by link source. It's assumed to be every item within a repeater.
+
+For now, TDUF supports only link sources as **INTEGER** fields (providing address to targets) and link targets as **REPEATER** fields.
+
+Given the following structure extract:
+```json
+{
+  "fields": [
+    {
+      "name": "linkSource",
+      "type": "INTEGER",
+      "size": 4,
+      "isLinkSource": true
+    },
+    ...
+    {
+      "name": "linkedEntries",
+      "type": "REPEATER",
+      "size": 2,
+      "isLinkTarget": true,
+      "subFields": [
+        {
+          "name": "linkTarget",
+          "type": "INTEGER",
+          "size": 4
+        },
+        ...
+      ]
+    }
+  ]
+}
+```
+
+When parsing file matching structure above, TDUF will create an association between *isLinkSource* tagged field and *isLinkTarget* tagged repeater field.
+
+Once parsing done and JSON file generated, following contents will be observed:
+```json
+{
+  "linkSource": 10,
+  "linkedEntries": [
+    {
+      "linkTarget": 100
+    },
+    {
+      "linkTarget": 200
+    }
+  ],
+  "#links#": [
+    {
+      "sourceKey": "linkSource1",
+      "targetKey": "linkTarget1"
+    },
+    {
+      "sourceKey": "linkSource2",
+      "targetKey": "linkTarget2"
+    }
+  ]
+}
+```
