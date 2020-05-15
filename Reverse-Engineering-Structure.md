@@ -241,12 +241,16 @@ Once parsing done and JSON file generated, following contents will be observed:
   "#links#": [
     {
       "sourceKey": "linkSource1",
-      "targetKey": "linkTarget1"
+      "targetKey": "linkedEntries[0]."
     },
     {
       "sourceKey": "linkSource2",
-      "targetKey": "linkTarget2"
+      "targetKey": "linkedEntries[1]."
     }
   ]
 }
 ```
+
+A special section, **#links#**, will appear in generated file. It lists all matched links while parsing. In example above, **targetKey** gives access to any repeater item which has been targeted.
+
+To manually go to a targeted item, you have to find in same JSON file the repeated array at `targetKey` location. Here, the target for linkSource1 is in `linkedEntry` array at first position (0), target for linkSource2 is in the same array at second position (1).
