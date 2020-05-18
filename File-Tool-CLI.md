@@ -6,7 +6,7 @@
 - **repack**: puts extracted contents back to BNK file.
 
 ## Generic
-- **jsonify**: converts a supported TDU file to JSON file, allowing it to be edited.
+- **jsonify**: converts a supported TDU file to JSON file, allowing it to be edited
 - **applyjson**: writes a json back to TDU file.
 
 ## Special ops
