@@ -1,4 +1,7 @@
-# Database conversion
+# Database conversion operations
+
+- **unpack_all**
+- **repack_all**
 
 ## From a directory
 
