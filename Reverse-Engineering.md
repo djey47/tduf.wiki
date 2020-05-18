@@ -12,6 +12,8 @@ Head to [[File Tool Reference|File-Tool-CLI]] for details.
 
 Concerning file structure, reference is available [[HERE|Reverse-Engineering-Structure]]
 
+Format of JSON files consumed or produced with **jsonify** or **applyjson** operation is described [[HERE|Reverse-Engineering-JSON]]
+
 ## TUTORIALS
 If you'd need to remember only one thing: you don't have to know the complete structure of a file to begin playing with it. Favor baby steps! 
 
