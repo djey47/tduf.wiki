@@ -1,16 +1,16 @@
 # JSON file format specification
 
-This article explains how are structured JSON files which TDUF generates from TDU binary file, or TDUF uses to generate a binary file back.
+This article explains how are structured JSON files which TDUF generates from TDU binary files, or uses to generate binary files back.
 
 ## Why JSON format?
 
-As it's a common and secure way to view and edit contents of a file; original game files are binaries, thus they need hexadecimal editors to be edited.
+As it's a common and secure way to view and edit contents of a file - even with a notepad; original game files are binaries, thus they need hexadecimal editors to be processed.
 
-Moreover, JSON files can be easily read/written from a ton of programming languages. Binary parsing still works but requires large algorithms. TDUF goal is to make it for you.
+Moreover, JSON files are supported by a ton of programming languages. Binary parsing still works but requires large algorithms. So, TDUF's goal is to make it for you.
 
 ## How does this work?
 
-File parsing/writing rely on 3 points:
+File parsing/writing rely on 3 mandatory parts:
 
 - original file (binary) you want to view or edit, ofc
 - a structure file (again, another JSON file!)
