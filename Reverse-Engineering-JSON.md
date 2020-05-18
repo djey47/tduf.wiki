@@ -16,7 +16,7 @@ File parsing/writing rely on 3 mandatory parts:
 - a structure file (again, another JSON file!)
 - TDUF CLI and/or another compliant tool (TDUF File Editor in the future if life permits it...)
 
-Here we're not dealing with details of JSON structure files. When needed, you shall head to [[HERE|Reverse-Engineering-Structure]].
+Here we won't deal with details of JSON structure files. When needed, you shall head to [[HERE|Reverse-Engineering-Structure]].
 
 ### Parsing binary files
 TDUF's FileTool provides **jsonify** operation.
