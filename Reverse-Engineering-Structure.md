@@ -1,4 +1,4 @@
-File structures are very important; they give ability to parse TDU files and read/write contents. We'll see below how structures do look like.
+File structures are very important; they give ability to parse TDU files and read/write contents. We'll see below how structures do look like and how to create/improve them.
 
 ## Contents
 - [[Let's start with example|Reverse-Engineering-Structure#lets-start-with-example]]
@@ -15,6 +15,7 @@ This JSON file describes known structure of files used by TDU, here is an adapte
 ```json
     {
       "name": "TDU BTRQ (BinaryTorque?)",
+      "fileNamePattern": "*.btrq",
       "comment": "A global comment about file structure...",
       "littleEndian": true,
       "cryptoMode": 1,
@@ -69,6 +70,7 @@ This JSON file describes known structure of files used by TDU, here is an adapte
 
 ## First level information reference:
 - **name** : to identify file you want to decode
+- **fileNamePattern** : used to determine automatically which structure file to be used for a given file
 - **littleEndian** : **true**/**false**, indicates byte order - most of TDU files are little endian, btw
 - **cryptoMode** : in case of encrypted file, indicates the encryption mode used
     - 0=Savegames,
