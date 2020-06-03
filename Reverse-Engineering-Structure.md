@@ -70,7 +70,7 @@ This JSON file describes known structure of files used by TDU, here is an adapte
 
 ## First level information reference:
 - **name** : to identify file you want to decode
-- **fileNamePattern** : used to determine automatically which structure file to be used for a given file
+- **fileNamePattern** : used to determine automatically to which file this structure applies to
 - **littleEndian** : **true**/**false**, indicates byte order - most of TDU files are little endian, btw
 - **cryptoMode** : in case of encrypted file, indicates the encryption mode used
     - 0=Savegames,
