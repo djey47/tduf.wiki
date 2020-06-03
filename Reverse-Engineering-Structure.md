@@ -70,13 +70,13 @@ This JSON file describes known structure of files used by TDU, here is an adapte
 
 ## First level information reference:
 - **name** : to identify file you want to decode
-- **fileNamePattern** : used to determine automatically to which file this structure applies to
+- (optional, TDUF 2.0+) **fileNamePattern** : used to determine automatically to which file this structure applies to
 - **littleEndian** : **true**/**false**, indicates byte order - most of TDU files are little endian, btw
 - **cryptoMode** : in case of encrypted file, indicates the encryption mode used
     - 0=Savegames,
     - 1=Others (db, btrq...)
 - **fields** : list of fields contained in this TDU file (see Field reference below)
-- (optional, TDUF 2.0+)**comment**: free text (surrounded by double quotes ofc), to help with understanding, debugging, etc. Does not perform any particular operation.
+- (optional, TDUF 2.0+) **comment**: free text (surrounded by double quotes ofc), to help with understanding, debugging, etc. Does not perform any particular operation.
 
 Note that **cryptoMode** set to 0 or 1 will make file to be automatically encrypted/decrypted by FileTool, so you won't have to worry about it.
 
@@ -88,10 +88,10 @@ Note that **cryptoMode** set to 0 or 1 will make file to be automatically encryp
 - **contentsSize** : number of bytes used by all fields in a **REPEATER** (can be formula - see _Size tricks_ below)
 - **subFields** : list of repeated fields (used when field type is a **REPEATER**)
 - **constantValue** : value of this field (will always be the same) - with hex format 0x[AA AA ...]
-- (optional, TDUF 2.0+)**comment**: free text like top-level section above
-- (optional, TDUF 2.0+)**condition**: determines if current field should appear or not (see _Conditions_ below)
-- (optional, TDUF 2.0+)**linkSource**: true meaning that current field value is address to another field (see _References_ below), only applicable to an **INTEGER**
-- (optional, TDUF 2.0+)**linkTarget**: true meaning that each repeated value is pointed by a link source (see _References_ below), only applicable to a **REPEATER**.
+- (optional, TDUF 2.0+) **comment**: free text like top-level section above
+- (optional, TDUF 2.0+) **condition**: determines if current field should appear or not (see _Conditions_ below)
+- (optional, TDUF 2.0+) **linkSource**: true meaning that current field value is address to another field (see _References_ below), only applicable to an **INTEGER**
+- (optional, TDUF 2.0+) **linkTarget**: true meaning that each repeated value is pointed by a link source (see _References_ below), only applicable to a **REPEATER**.
 
 
 ### Field types:
