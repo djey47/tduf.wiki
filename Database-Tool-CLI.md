@@ -26,6 +26,8 @@ From TDUF Command Line Interpreter, type and run:
 - **apply-tdupk**: to patch any game install with a TDUPE performance pack
 - **convert-patch**: to convert a TDUMT patch to TDUF format (not all TDUMT instructions supported for now).
 
+Some of those operations are described in context via following link [[Patching-Database]].
+
 # Integrity check
 
 *TODO*
