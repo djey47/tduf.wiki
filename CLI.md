@@ -3,7 +3,7 @@ All articles in this section rely on advanced part of TDUF toolset: command line
 They are ugly but much more powerful than graphical, 'click-button' applications, but require practicing before using them normally. That's why I only recommend them to power users, modders, or curious people.
 
 Those simple commands are here to help user:
-- `help` displays help message
+- `help` displays help message and version information
 - `logs` displays all log files in default editor
 - `settings` opens tduf setting in default editor.
 
