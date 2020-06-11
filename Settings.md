@@ -1,6 +1,10 @@
-# Description of TDUF properties file
+# Access to settings
 
-Have a look at **[User Home]\ .tduf\tduf.properties** file - you might need to run TDUF editor at least once to create it:
+Have a look at **[User Home]\ .tduf\tduf.properties** file - you might need to run TDUF editor at least once to create it.
+
+_(from TDUF 2.0)_ Settings file can be edited via command line as well: from TDUF root directory type `settings`; it will open settings file in default editor.
+
+# Description of TDUF properties file
 
 ```
 #TDUF configuration
