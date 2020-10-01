@@ -12,6 +12,7 @@
         * [[Quick Tour|Quick-Tour-Editor]]
         * [[Handle File Mapping|File-Mapping-Editor]]
         * [[Adjust Cameras|Adjust-Cameras-Editor]]
+        * [[Materials Editor|Materials-Editor]]
         * [[Advanced|Advanced-Editor]]
         * [[Troubleshooting|Troubleshooting-Editor]]
     * [[Concepts|Concepts]]
