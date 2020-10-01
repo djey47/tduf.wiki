@@ -1,4 +1,4 @@
-*Feature available from TDUF 2.0*
+*(from TDUF 2.0)*
 
 This allows to display and modify colors that are assigned to different vehicle parts:
   - exterior: main color, secondary color, brake calipers
