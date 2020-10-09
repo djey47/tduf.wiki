@@ -30,6 +30,8 @@ _Filtering:_
 * **Try-Fix** (may take a while). Database is repacked automatically.
 
 ## Screenshots
+*Note: screens depicted here have been taken at earlier stages of TDUF and as such may not be 100% accurate with current version. Feel free to submit a documentation issue if you feel lost 😄*
+
 ![Empty editor](https://github.com/djey47/tduf/raw/master/src/wiki/tduf-database-editor-check-result.png)
 
 # Import / Export data
