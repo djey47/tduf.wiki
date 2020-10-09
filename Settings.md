@@ -24,19 +24,23 @@ Before making any changes, make sure TDUF editor has been closed.
 `tduf.editor.profile`
 `tduf.editor.locale`
 
+Used to automatically switch to gievn profile and locale the next time GUI is launched. Those settings are also set by the editor at each change.
+
 ## Locations
 `tdu.database.directory`
 `tdu.root.directory`
 
+Used to define default locations for TDU files: database and game root respectively. For advanced use, they can be totally independent of each other.
+
 ## Debugging
 `tduf.editor.debugging.enabled`
 
-Set value to `true` to enable debugging. Default value is `false`.
+Set value to `true` to enable debugging. Default value is `false`. Debugging will produce more logs and thus you may experience performance hit.
 
 ## Disabling plugins
 `tduf.editor.plugins.enabled`
 
-Set value to `false` to disable plugins. Default value is `true`.
+Set value to `false` to disable plugins. Default value is `true`. Database Editor is faster without plugins, but at the cost of limited features: only basic editing works.
 
 ## Using color theme
 *(from TDUF 2.0)*
