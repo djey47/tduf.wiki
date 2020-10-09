@@ -43,4 +43,4 @@ Set value to `false` to disable plugins. Default value is `true`.
 
 `tduf.editor.theme` (not mandatory)
 
-Set value to `xxx`, matching a *theme-xxx.css* file specifying colors to be used. All available CSS files are in TDUF's *themes* directory, and must be copied into directory containing  **tduf.properties** file (see *Access to settings* above section for location) to be taken into account.
+Set value to `xxx`, matching a *theme-xxx.css* file specifying colors to be used. All available CSS files are in TDUF's *themes* directory, and must be copied into directory containing  **tduf.properties** file (refer to *Access to settings* above section) to be taken into account.
