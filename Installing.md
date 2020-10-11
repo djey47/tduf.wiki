@@ -15,7 +15,7 @@ Either you'll install JRE from Oracle web site, either you may drop a portable J
 - For Windows: https://bit.ly/2yOta0C
 - And Linux: https://bit.ly/3dfBRzL
 
-Official download only requires to run install and all will be set up for you; concerning portable distributions, you'll have to extract archive to **<tduf directory>\tools\jre** directory to be taken into account.
+Official download only requires to run install and all will be set up for you; concerning portable distributions, you'll have to extract archive to **(tduf directory)\tools\jre** directory to be taken into account.
 
 ## Install steps
 1. Extract downloaded zip archive to location of your choice
