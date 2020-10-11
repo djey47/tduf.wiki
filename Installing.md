@@ -6,6 +6,7 @@ This article is intended to users, not developers.
 - Machine: Multicore processor, at least 4Gb of RAM. (For information TDUF runs at reasonable speed on a '2009 laptop).
 - Operating System: 64-bit Windows 7 and newer, 64-bit Linux (Ubuntu, Mint...)
 - TDUF relies on TDUMT, so the latter must be able to run without errors on Windows (Linux will require *mono-complete* package to be installed)
+- Java Runtime Environment, see below.
 
 ### Java
 JREs 8 to 10 are supported, they need to include JavaFX packages. More recent versions don't bring all the required components - so use them at your own risk and don't report errors.
