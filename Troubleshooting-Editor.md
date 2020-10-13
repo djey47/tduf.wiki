@@ -6,7 +6,7 @@ When reporting an issue, always check then attach contents of file: *logs/Databa
 
 *(From TDUF 1.13.0)* To ensure information is the most complete possible, you should [[enable debugging mode|Settings#debugging]] in the settings file.
 
-*(From TDUF 2.0)* See [[shortcut|Troubleshooting#accessing-logs-for-gui-applications]].
+*(From TDUF 2.0)* See CLI [[shortcut|Troubleshooting#accessing-logs-for-gui-applications]], or the *Settings => Advanced... => Browse logs* menu.
 
 ## Database paths are invalid or controls are missing (UI does not look like provided screens)
 
