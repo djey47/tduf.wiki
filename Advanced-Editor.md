@@ -8,6 +8,8 @@ Debugging mode for Database Editor allows more technical information to be writt
 To do so, edit global settings file: **documents and settings\username\ .tduf\tduf.properties** and add line:
 `tduf.editor.debugging.enabled=true`, save, then restart application.
 
+Settings may also be accessed wia the GUI, following *Settings => Advanced... => Browse logs...* menu.
+
 # Disable all plugins at once
 _From TDUF 1.12.0_
 
