@@ -16,7 +16,7 @@ A few tools are available. They can be invoked as following:
     [ToolName] [command] [options]
 
 ## ToolName
-Possible values: DatabaseTool, CameraTool, ... execute **intro** command to know which can be used.
+Possible values: DatabaseTool, CameraTool, ... execute `help` command to know which can be used.
 
 ## Command
 That's a particular operation which belongs to forementioned tool. e.g **unpack-all** for DatabaseTool.
