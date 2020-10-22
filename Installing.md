@@ -8,16 +8,17 @@ This article is intended to users, not developers.
 - TDUF relies on TDUMT, so the latter must be able to run without errors on Windows (Linux will require *mono-complete* package to be installed)
 - Java Runtime Environment, see below.
 
-### Java
-JREs 8 to 10 are supported, they need to include JavaFX packages. More recent versions don't bring all the required components - so use them at your own risk and don't report errors.
+## Install steps
+1. Extract downloaded zip archive to location of your choice
+2. You're good to go!
 
-Either you'll install JRE from Oracle web site, either you may drop a portable Java zip specially crafted for TDUF:
+### Java
+JREs 8 to 10 are supported, they need to include JavaFX packages. More recent versions don't bring all the required components - so use them at your own risk.
+
+Either you'll download it from Oracle web site, either you may get a portable Java zip specially crafted for TDUF:
 
 - For Windows: https://bit.ly/2yOta0C
 - And Linux: https://bit.ly/3dfBRzL
 
-Official download only requires to run install and all will be set up for you; concerning portable distributions, you'll have to extract archive to **(tduf directory)\tools\jre** directory to be taken into account.
+Official download only requires to run install and all will be set up for you; concerning portable distributions, you'll have to extract zip archive to **(tduf directory)\tools** directory to be taken into account.
 
-## Install steps
-1. Extract downloaded zip archive to location of your choice
-2. You're good to go!
