@@ -2,7 +2,7 @@ All articles in this section rely on advanced part of TDUF toolset: command line
 
 They are ugly but much more powerful than graphical, 'click-button' applications, but require practicing before using them normally. That's why I only recommend them to power users, modders, or curious people.
 
-To access CLI tools, open command line interpreter (CMD or PowerShell) from TDUF install directory (from Explorer, SHIFT + right click shortcut does the trick generally).
+To access CLI tools, open command line interpreter (CMD or PowerShell) from TDUF install directory (from Explorer, `SHIFT + right-click` shortcut does the trick generally).
 
 Those simple commands are here to help user:
 - `help` displays help message and version information
