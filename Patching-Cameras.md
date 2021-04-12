@@ -95,4 +95,4 @@ When applying patch file above, contents of property file will be used to fill t
 
 ### DatabaseEditor 
 
-See this article: [[TDUF-Database-Editor-Cameras]]
+See this article: [[Adjust-Cameras-Editor]]
