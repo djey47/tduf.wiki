@@ -8,6 +8,8 @@ Thanks to community.
 
 [First steps in TDUF software, how to export car modification to a file](https://turboduck.net/forums/topic/33423-tduf-most-advanced-modding-tools-for-tdu-so-far/?do=findComment&comment=612558&_rid=8894) - by postcd, hosted @turboduck
 
+[How to add your car mods as a tuning car](https://turboduck.net/forums/topic/37141-how-to-add-your-car-mods-as-a-tuning-car-guide/) - y DAN, hosted @turboduck
+
 # Dealers & V-Rents
 [Locating vehicles](https://github.com/djey47/tdu-cp/wiki/TDUF-Locating-Vehicles)
 
