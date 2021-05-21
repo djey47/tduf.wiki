@@ -14,6 +14,7 @@
         * [[Adjust Cameras|Adjust-Cameras-Editor]]
         * [[Materials Editor|Materials-Editor]]
         * [[Advanced|Advanced-Editor]]
+        * [[Tutorials|Database-Editor-Misc-Tutorials]]
         * [[Troubleshooting|Troubleshooting-Editor]]
     * [[Concepts|Concepts]]
         * [[Patching Cameras|Patching-Cameras]]
