@@ -24,7 +24,7 @@ Before making any changes, make sure TDUF editor has been closed.
 `tduf.editor.profile`
 `tduf.editor.locale`
 
-Used to automatically switch to gievn profile and locale the next time GUI is launched. Those settings are also set by the editor at each change.
+Used to automatically switch to given profile and locale the next time GUI is launched. Those settings are also set by the editor at each change.
 
 ## Locations
 `tdu.database.directory`
